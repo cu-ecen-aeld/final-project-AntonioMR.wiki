@@ -1,14 +1,12 @@
 # Overview
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provide's an overview of [Antonio Morales](https://github.com/AntonioMR) contribution to the AESD Final Project [AESD_CANbus_Analyzer](https://github.com/AntonioMR/AESD_CANbus_Analyzer/)
 
 # Video Outline
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* <TODO: Describe video>
 
 ## Challenges
 My most difficult challenge when implementing this project were:

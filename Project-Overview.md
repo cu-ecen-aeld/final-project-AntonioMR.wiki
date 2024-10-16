@@ -41,4 +41,5 @@ TBD: Modify the content below:
 * Antonio Morales
 
 ## Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project schedule](https://github.com/users/AntonioMR/projects/2)
+[Project schedule](https://github.com/users/AntonioMR/projects/2)
