@@ -4,7 +4,8 @@
 TBD: Add your project overview, including goals and motivation.
 This project aims to use the CANbus to create a CAN message logger and message statistics analyzer.
 The idea is that the project will serve as a tool for developing other designs based on CANbus communications, as well as aiding in diagnostics.
-TBD: Include block diagram.
+
+![System block diagram](/images/AESD_CANbus_Analyzer.drawio.svg)
 
 ## Target Build System
 The project intends to use Buildroot as the environment to generate the embedded Linux system.

@@ -14,10 +14,11 @@ Please use these status icons for the status column:
 
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
-## Project Backlog
+## Project Backlog	
 
 | Target Milestone | Status | Owner        | Issue Link                                             |
 |----------|-------------|-----------------|--------------------------------------------------------|
+| Sprint 1 | :heavy_check_mark: | Antonio Morales | [Add Buildroot to the final Project](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/19)            |
 | Sprint 1 | :heavy_plus_sign: | Antonio Morales | [Configure Buildroot for Beaglebone Black](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/1)            |
 | Sprint 1 | :x: | Antonio Morales | [Configure Project repo for Buildroot](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/2)                |
 | Sprint 1 | :x: | Antonio Morales | [Configure CAN controllers in Buildroot](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/3)              |
