@@ -18,6 +18,7 @@ Two transceivers based on the [Texas Instrument SN65HVD230](https://www.ti.com/p
 * [U-boot](https://github.com/u-boot/u-boot)
 * [Linux kernel](https://github.com/torvalds/linux)
 * [Buildroot](https://buildroot.org/)
+* [CAN-Utils](https://github.com/linux-can/can-utils)
 
 ## Previously Discussed Content
 The project intends to use the knowledge from the course on how to configure and generate a bootloader, kernel, and file system using Buildroot.
