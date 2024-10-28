@@ -13,11 +13,11 @@ Please use these status icons for the status column:
 
 | Target Milestone | Status | Owner        | Issue Link                                             |
 |----------|-------------|-----------------|--------------------------------------------------------|
-| Sprint 1 | :x: | Antonio Morales | [Add Buildroot to the final Project](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/19)            |
-| Sprint 1 | :x: | Antonio Morales | [Configure Buildroot for Beaglebone Black](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/1)            |
-| Sprint 1 | :x: | Antonio Morales | [Configure Project repo for Buildroot](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/2)                |
-| Sprint 1 | :x: | Antonio Morales | [Configure CAN controllers in Buildroot](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/3)              |
-| Sprint 1 | :x: | Antonio Morales | [Configure serial port connection](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/4)                    |
+| Sprint 1 | :heavy_check_mark: | Antonio Morales | [Add Buildroot to the final Project](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/19)            |
+| Sprint 1 | :heavy_check_mark: | Antonio Morales | [Configure Buildroot for Beaglebone Black](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/1)            |
+| Sprint 1 | :heavy_check_mark: | Antonio Morales | [Configure Project repo for Buildroot](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/2)                |
+| Sprint 1 | :heavy_plus_sign: | Antonio Morales | [Configure CAN controllers in Buildroot](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/3)              |
+| Sprint 1 | :heavy_plus_sign: | Antonio Morales | [Configure serial port connection](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/4)                    |
 | Sprint 1 | :x: | Antonio Morales | [Generate Linux system with Buildroot](https://github.com/AntonioMR/AESD_CANbus_Analyzer/issues/5)                |
 | Sprint 2 | :x: | Antonio Morales | [Connect and test CAN transceivers](https://github.com/AntonioMR/AESD_CANbus_Analyzer/)                   |
 | Sprint 2 | :x: | Antonio Morales | [Validate basic CAN communication](https://github.com/AntonioMR/AESD_CANbus_Analyzer/)                    |
